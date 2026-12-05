@@ -1,8 +1,15 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2026-12-04T10:20:50.642Z",
+  "checked_at": "2026-12-05T02:31:42.062Z",
   "items": [
+    {
+      "title": "Football Ultimate Team™ 27 - Premier League Barclaysmen",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-barclaysmen",
+      "source": "Electronic Arts",
+      "published": "December 4, 2026",
+      "summary": "Premier League Barclaysmen in Football Ultimate Team™ recaptures the magic of one of the most memorable periods in football history."
+    },
     {
       "title": "EA SPORTS FC™ 27 Season 3: Premier League Barclaysmen",
       "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-season-3-pl-barclaysmen",
@@ -86,13 +93,6 @@
       "source": "Electronic Arts",
       "published": "October 28, 2026",
       "summary": "Explore the upcoming November gameplay changes and active investigations in our October FC 27 Developer Notes"
-    },
-    {
-      "title": "Become an FC 27 Club Member by Nov. 1, Get a David Luiz-Inspired Evolution",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-month-1-evolutions-rewards",
-      "source": "Electronic Arts",
-      "published": "October 28, 2026",
-      "summary": "Learn more about the Club Member exclusive Evolution based on the Hall of FUT legacy of David Luiz."
     }
   ]
 }
