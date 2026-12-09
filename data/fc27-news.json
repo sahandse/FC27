@@ -1,7 +1,7 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2026-12-08T20:35:15.210Z",
+  "checked_at": "2026-12-09T23:31:32.964Z",
   "items": [
     {
       "title": "Football Ultimate Team™ 27 - Premier League Barclaysmen",
@@ -9,6 +9,13 @@
       "source": "Electronic Arts",
       "published": "December 4, 2026",
       "summary": "Premier League Barclaysmen in Football Ultimate Team™ recaptures the magic of one of the most memorable periods in football history."
+    },
+    {
+      "title": "EA SPORTS FC™ 27 | The Grounds Developer Notes - December",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-december-the-grounds-developer-notes",
+      "source": "Electronic Arts",
+      "published": "December 9, 2026",
+      "summary": "See what’s coming next to The Grounds in EA SPORTS FC 27, including Party Finder, queue upgrades, Photofit, new Archetypes, and more."
     },
     {
       "title": "EA SPORTS FC™ 27 Season 3: Premier League Barclaysmen",
@@ -86,13 +93,6 @@
       "source": "Electronic Arts",
       "published": "November 6, 2026",
       "summary": "Celebrate European nights with the latest Player Items, Live Events, Objectives, Evolutions, and more in Football Ultimate Team™."
-    },
-    {
-      "title": "EA SPORTS FC™ 27 | Gameplay Developer Notes - October",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-october-gameplay-developer-notes",
-      "source": "Electronic Arts",
-      "published": "October 28, 2026",
-      "summary": "Explore the upcoming November gameplay changes and active investigations in our October FC 27 Developer Notes"
     }
   ]
 }
