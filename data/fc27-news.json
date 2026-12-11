@@ -1,7 +1,7 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2026-12-09T23:31:32.964Z",
+  "checked_at": "2026-12-11T01:40:30.521Z",
   "items": [
     {
       "title": "Football Ultimate Team™ 27 - Premier League Barclaysmen",
@@ -9,6 +9,20 @@
       "source": "Electronic Arts",
       "published": "December 4, 2026",
       "summary": "Premier League Barclaysmen in Football Ultimate Team™ recaptures the magic of one of the most memorable periods in football history."
+    },
+    {
+      "title": "EA SPORTS FC™ 27 | Title Update v1.3.1",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-title-update-v1-3-1",
+      "source": "Electronic Arts",
+      "published": "December 10, 2026",
+      "summary": "Find out the latest EA SPORTS FC™ 27 Update details in the Title Update v1.3.1 Notes."
+    },
+    {
+      "title": "EA SPORTS FC™ 27 Free Trial",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-free-trial",
+      "source": "Electronic Arts",
+      "published": "December 10, 2026",
+      "summary": "Experience everything EA SPORTS FC™ 27 has to offer between 10 December and 13 December"
     },
     {
       "title": "EA SPORTS FC™ 27 | The Grounds Developer Notes - December",
@@ -79,20 +93,6 @@
       "source": "Electronic Arts",
       "published": "November 10, 2026",
       "summary": "Find out the latest EA SPORTS FC™ 27 Update details in the Title Update v1.2.0 Notes."
-    },
-    {
-      "title": "EA SPORTS FC™ 27 | Title Update v1.2.0 Pitch Notes",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/update-v1-2-pitch-notes",
-      "source": "Electronic Arts",
-      "published": "November 9, 2026",
-      "summary": "EA SPORTS FC™ 27 Title Update v1.2.0 includes our first set of Gameplay adjustments, Career UI updates, & fixes across The Grounds & FUT."
-    },
-    {
-      "title": "Football Ultimate Team™ 27 - UEFA Road to the Knockouts",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-uefa-road-to-the-knockouts",
-      "source": "Electronic Arts",
-      "published": "November 6, 2026",
-      "summary": "Celebrate European nights with the latest Player Items, Live Events, Objectives, Evolutions, and more in Football Ultimate Team™."
     }
   ]
 }
