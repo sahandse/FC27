@@ -1,7 +1,7 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2026-12-15T05:21:11.758Z",
+  "checked_at": "2026-12-16T03:47:50.815Z",
   "items": [
     {
       "title": "Football Ultimate Team™ 27 - Festive Showdowns",
@@ -9,6 +9,13 @@
       "source": "Electronic Arts",
       "published": "December 11, 2026",
       "summary": "Gather around the FUT™ fireplace for Festive Showdowns, celebrating crucial clashes in the 2026/27 season in Football Ultimate Team™."
+    },
+    {
+      "title": "EA SPORTS FC™ 27 TOTY Edition Info",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/toty-edition-info",
+      "source": "Electronic Arts",
+      "published": "December 15, 2026",
+      "summary": "Build your squad alongside the world’s best with EA SPORTS FC™ 27 Team of the Year Edition"
     },
     {
       "title": "EA SPORTS FC™ 27 | Title Update v1.3.1",
@@ -86,13 +93,6 @@
       "source": "Electronic Arts",
       "published": "November 13, 2026",
       "summary": "Welcome back era-defining legends from 18 years of Football Ultimate Team™ history with Hall of FUT: Unleashed."
-    },
-    {
-      "title": "EA SPORTS FC™ 27 | FUT Developer Notes - November",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc27-november-gameplay-developer-notes",
-      "source": "Electronic Arts",
-      "published": "November 11, 2026",
-      "summary": "Read our latest notes on Evolutions, Streamlined SBCs, & Champions rewards for FC 27"
     }
   ]
 }
