@@ -1,7 +1,7 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2026-12-18T15:07:28.484Z",
+  "checked_at": "2026-12-18T23:45:28.536Z",
   "items": [
     {
       "title": "Football Ultimate Team™ 27 - Festive Showdowns",
@@ -9,6 +9,13 @@
       "source": "Electronic Arts",
       "published": "December 11, 2026",
       "summary": "Gather around the FUT™ fireplace for Festive Showdowns, celebrating crucial clashes in the 2026/27 season in Football Ultimate Team™."
+    },
+    {
+      "title": "Football Ultimate Team™ 27 - Winter Wildcards",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-winter-wildcards",
+      "source": "Electronic Arts",
+      "published": "December 18, 2026",
+      "summary": "Build for the winter as ICONs and Heroes headline the holidays with Winter Wildcards in Football Ultimate Team™."
     },
     {
       "title": "EA SPORTS FC™ 27 TOTY Edition Info",
@@ -86,13 +93,6 @@
       "source": "Electronic Arts",
       "published": "November 20, 2026",
       "summary": "A storm has landed in Football Ultimate Team™, bringing new dynamic Player Items, the Thunderstruck Token Store, Electric Evolutions, and more."
-    },
-    {
-      "title": "Football Ultimate Team™ 27 - Hall of FUT: Unleashed",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/hall-of-fut-unleashed",
-      "source": "Electronic Arts",
-      "published": "November 13, 2026",
-      "summary": "Welcome back era-defining legends from 18 years of Football Ultimate Team™ history with Hall of FUT: Unleashed."
     }
   ]
 }
