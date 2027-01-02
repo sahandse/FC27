@@ -1,14 +1,14 @@
 {
   "source": "Electronic Arts",
   "source_url": "https://www.ea.com/games/ea-sports-fc/fc-27",
-  "checked_at": "2027-01-01T16:48:28.281Z",
+  "checked_at": "2027-01-02T01:18:34.942Z",
   "items": [
     {
-      "title": "Football Ultimate Team™ 27 - Festive Showdowns",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series",
+      "title": "Football Ultimate Team™ 27 - Running Riot",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-running-riot",
       "source": "Electronic Arts",
-      "published": "December 11, 2026",
-      "summary": "Gather around the FUT™ fireplace for Festive Showdowns, celebrating crucial clashes in the 2026/27 season in Football Ultimate Team™."
+      "published": "January 1, 2027",
+      "summary": "Meet the players leading the charge for their clubs as Running Riot rewards red-hot form with in-game upgrades in Football Ultimate Team™."
     },
     {
       "title": "Football Ultimate Team™ 27 - Winter Wildcards",
@@ -23,6 +23,13 @@
       "source": "Electronic Arts",
       "published": "December 15, 2026",
       "summary": "Build your squad alongside the world’s best with EA SPORTS FC™ 27 Team of the Year Edition"
+    },
+    {
+      "title": "Football Ultimate Team™ 27 - Festive Showdowns",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-festive-showdowns-series",
+      "source": "Electronic Arts",
+      "published": "December 11, 2026",
+      "summary": "Gather around the FUT™ fireplace for Festive Showdowns, celebrating crucial clashes in the 2026/27 season in Football Ultimate Team™."
     },
     {
       "title": "EA SPORTS FC™ 27 | Title Update v1.3.1",
@@ -86,13 +93,6 @@
       "source": "Electronic Arts",
       "published": "November 25, 2026",
       "summary": "The iconic voice of John Motson returns, celebrating the life and legacy of one of England’s most cherished football commentators in EA SPORTS FC™ 27."
-    },
-    {
-      "title": "Football Ultimate Team™ 27 - Black Friday: Thunderstruck",
-      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-bf-thunderstruck",
-      "source": "Electronic Arts",
-      "published": "November 20, 2026",
-      "summary": "A storm has landed in Football Ultimate Team™, bringing new dynamic Player Items, the Thunderstruck Token Store, Electric Evolutions, and more."
     }
   ]
 }
